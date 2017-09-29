@@ -1,5 +1,3 @@
-# Game
-
 An implementation of the Interface Game (`renderEngine.Game`) is given to the Engine at start of the Game, containing initialization and game code.
 
 It should always implement following methods:
