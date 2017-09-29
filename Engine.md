@@ -29,3 +29,5 @@ The file path to the obj file
 The file path to the texture file
 * shineDamper, reflectivity: `float`  
 Read more about these shader related values here: [Shader Configuration](https://github.com/Skoolin/GameEngine/wiki/Shader-Configuration)  
+
+## Others will be documented as well, but thery follow the same scheme!
