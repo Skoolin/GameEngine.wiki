@@ -1,3 +1,6 @@
 # Welcome to the GameEngine wiki!
 
-Documentation about how to use the Engine here:
+Current API Documentation here: (sparse, changing constantly)
+
+
+API planned for 1.0.0:
