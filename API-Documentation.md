@@ -1,5 +1,3 @@
-# API Documentation
-
 ## Engine
 The Engine class (`renderEngine.Engine`) is the main interface class, containing most interfacing methods
 [Engine](https://github.com/Skoolin/GameEngine/wiki/Engine)
